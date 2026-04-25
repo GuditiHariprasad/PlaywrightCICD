@@ -28,7 +28,7 @@ test.describe('Sauce Labs Demo Website Tests', () => {
     // Verify error message is displayed
     const errorMessage = page.locator('[data-test="error"]');
     await expect(errorMessage).toBeVisible();
-    await expect(errorMessage).toContainText('Username and password do not match');
+    await expect(errorMessage).toContainText('Username and password do not match1');
   });
 
   // Test 3: Add items to cart
